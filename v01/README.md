@@ -1,4 +1,4 @@
-# 4InGeoPol · v01 — O globo cru
+# 4InGeoPol · v01 — O globo
 
 Primeira versão pública do **4InGeoPol**, um globo interativo de geopolítica feito do zero no navegador.
 
