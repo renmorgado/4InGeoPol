@@ -17,7 +17,7 @@ Esta versão traz só a base: o mapa-múndi, sem camadas de dados. É o ponto de
 
 ## Como abrir
 
-Abra o `index.html` num navegador moderno (Chrome, Edge ou Firefox), no computador ou no celular. É um arquivo só, não precisa instalar nada.
+https://renmorgado.github.io/4InGeoPol/v01/
 
 ## Créditos
 
